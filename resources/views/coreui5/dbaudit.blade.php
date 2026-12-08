@@ -1,10 +1,12 @@
 @extends('coreui5.layout')
 
-@section('css')
+@section('pageTitle', __('Audit'))
+
+@section('htmlHeader')
   @jxnCss
 @endsection
 
-@section('js')
+@section('htmlFooter')
   @jxnJs
 
   @jxnScript

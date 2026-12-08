@@ -36,7 +36,7 @@ Route::get('/export/{filename}', function(string $filename) {
             }
             flush();
         }
-    }, $options->filename, [
+    }, $options->filename(), [
         'Content-Type' => $options->contentType(),
         'Content-Disposition' => $options->contentDisposition(),
         'Cache-Control' => 'no-cache',

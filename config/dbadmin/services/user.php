@@ -12,7 +12,7 @@ return [
         }
         public function name(): string
         {
-            return Auth::user()->name ?? '';;
+            return Auth::user()->name ?? '';
         }
         public function roles(): array
         {

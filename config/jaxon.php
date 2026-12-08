@@ -11,9 +11,9 @@ return [
         'assets' => [
             'export' => true,
             'minify' => true,
-            'uri' => '/jaxon/app-0.15.0',
-            'dir' => public_path('/jaxon/app-0.15.0'),
-            // 'file' => '',
+            'uri' => '/dbadmin/app',
+            'dir' => public_path('/dbadmin/app'),
+            // 'file' => 'dbadmin-0.16.0',
             'include' => [
                 'dialog_code' => false,
             ],
@@ -23,9 +23,6 @@ return [
             'lib' => [
                 'use' => ['bootstrap5', 'bulma', 'sweetalert', 'cute', 'notyf'],
             ],
-        ],
-        'storage' => [
-            'stores' => [],
         ],
         'upload' => [
             'enabled' => false,

@@ -2,6 +2,7 @@
 
 use App\Http\Middleware\DbAdminMiddleware;
 use App\Http\Middleware\DbAuditMiddleware;
+use App\Http\Middleware\StorageMiddleware;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -21,6 +22,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->group('jaxon.dbadmin.config', [
             DbAdminMiddleware::class,
+            StorageMiddleware::class,
             'jaxon.config',
         ]);
         $middleware->group('jaxon.dbaudit.config', [

@@ -1,10 +1,12 @@
 @extends('bulma.layout')
 
-@section('css')
+@section('pageTitle', __('Admin'))
+
+@section('htmlHeader')
   @jxnCss
 @endsection
 
-@section('js')
+@section('htmlFooter')
   @jxnJs
 
   @jxnScript
