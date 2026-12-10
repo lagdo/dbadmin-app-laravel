@@ -24,7 +24,8 @@ class DbAuditMiddleware
     public function handle(Request $request, Closure $next): Response
     {
         // Register the DbAudit package.
-        DbAuditPackage::register(config_path('/dbadmin'), route('dbaudit.jaxon'), 'dbaudit-0.16.0');
+        DbAuditPackage::register(config_path('/dbadmin'),
+            route('dbaudit.jaxon', absolute: false), 'dbaudit-0.16.0');
 
         // Register the view namespace
         $jaxon = jaxon();

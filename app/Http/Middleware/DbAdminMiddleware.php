@@ -24,7 +24,8 @@ class DbAdminMiddleware
     public function handle(Request $request, Closure $next): Response
     {
         // Register the DbAdmin package.
-        DbAdminPackage::register(config_path('/dbadmin'), route('dbadmin.jaxon'), 'dbadmin-0.16.0');
+        DbAdminPackage::register(config_path('/dbadmin'),
+            route('dbadmin.jaxon', absolute: false), 'dbadmin-0.16.0');
 
         // Register the view namespace
         $jaxon = jaxon();
