@@ -25,7 +25,7 @@ return [
             ],
         ],
         'upload' => [
-            'enabled' => false,
+            'enabled' => true,
         ],
     ],
     'lib' => [
